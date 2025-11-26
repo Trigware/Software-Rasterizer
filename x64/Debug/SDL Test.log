@@ -1,0 +1,23 @@
+﻿  Drawing.cpp
+C:\Users\Honzík\source\repos\SDL Test\SDL Test\Drawing.h(84,73): warning C4244: return: double se převádí na float; může dojít ke ztrátě dat.
+  (kompilování zdrojového souboru Drawing.cpp)
+  
+C:\Users\Honzík\source\repos\SDL Test\SDL Test\Drawing.cpp(14,22): warning C4305: inicializování: zkrácení z: double na: float
+C:\Users\Honzík\source\repos\SDL Test\SDL Test\Drawing.cpp(16,24): warning C4305: inicializování: zkrácení z: double na: float
+C:\Users\Honzík\source\repos\SDL Test\SDL Test\Drawing.cpp(34,19): warning C4244: inicializování: float se převádí na uint32_t; může dojít ke ztrátě dat.
+C:\Users\Honzík\source\repos\SDL Test\SDL Test\Drawing.cpp(34,65): warning C4244: inicializování: float se převádí na uint32_t; může dojít ke ztrátě dat.
+C:\Users\Honzík\source\repos\SDL Test\SDL Test\Drawing.cpp(78,48): warning C4305: argument: zkrácení z: double na: float
+C:\Users\Honzík\source\repos\SDL Test\SDL Test\Drawing.cpp(78,43): warning C4305: argument: zkrácení z: double na: float
+C:\Users\Honzík\source\repos\SDL Test\SDL Test\Drawing.cpp(78,69): warning C4305: argument: zkrácení z: double na: float
+C:\Users\Honzík\source\repos\SDL Test\SDL Test\Drawing.cpp(85,88): warning C4244: argument: int32_t se převádí na float; může dojít ke ztrátě dat.
+C:\Users\Honzík\source\repos\SDL Test\SDL Test\Drawing.cpp(87,36): warning C4244: =: float se převádí na int32_t; může dojít ke ztrátě dat.
+C:\Users\Honzík\source\repos\SDL Test\SDL Test\Drawing.cpp(99,50): warning C4244: argument: int se převádí na float; může dojít ke ztrátě dat.
+C:\Users\Honzík\source\repos\SDL Test\SDL Test\Drawing.cpp(100,25): warning C4244: inicializování: float se převádí na int; může dojít ke ztrátě dat.
+C:\Users\Honzík\source\repos\SDL Test\SDL Test\Drawing.cpp(100,78): warning C4244: inicializování: float se převádí na int; může dojít ke ztrátě dat.
+C:\Users\Honzík\source\repos\SDL Test\SDL Test\Drawing.cpp(130,56): warning C4244: argument: int se převádí na float; může dojít ke ztrátě dat.
+C:\Users\Honzík\source\repos\SDL Test\SDL Test\Drawing.cpp(131,14): warning C4244: inicializování: float se převádí na int; může dojít ke ztrátě dat.
+C:\Users\Honzík\source\repos\SDL Test\SDL Test\Drawing.cpp(45,1): warning C4715: Vec3F::operator[]: ne všechny cesty k ovládacím prvkům vrací hodnotu
+C:\Users\Honzík\source\repos\SDL Test\SDL Test\Drawing.cpp(54,1): warning C4715: Vec3F::operator[]: ne všechny cesty k ovládacím prvkům vrací hodnotu
+  SDL Test.vcxproj -> C:\Users\Honzík\source\repos\SDL Test\x64\Debug\SDL Test.exe
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.
